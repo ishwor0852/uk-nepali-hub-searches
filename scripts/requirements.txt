@@ -1,0 +1,4 @@
+ddgs>=9.0
+google-genai>=1.20
+pydantic>=2.7
+python-dotenv>=1.0
