@@ -1,3 +1,5 @@
 date_utc,search,result,received,inserted,duplicates,rejected
 2027-01-01 14:17,events,saved,1,0,1,0
 2027-01-01 14:17,businesses,saved,0,0,0,0
+2027-01-02 10:12,events,saved,4,0,4,0
+2027-01-02 10:12,businesses,saved,46,11,35,0
